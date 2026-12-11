@@ -15,6 +15,7 @@ Based in Canton, Michigan · US citizen · open to software, AI and application-
 | [**UBS-Framework \[Demo\]**](https://github.com/Aashir-Adnan/UBS-Framework-Demo) | The server half of UBS. You declare an endpoint as data and one middleware pipeline does auth, permissions, validation, versioning, pagination and the SQL. `npm run demo` walks a live app through 15 requests. | Node.js, Express, SQLite, JWT, tests, CI |
 | [**UBS-Portal \[Demo\]**](https://github.com/Aashir-Adnan/UBS-Portal-Demo) | The client half. One React app that is both a documentation site with its own MDX engine and an internal tools portal: multi-tenant org, role and permission admin, and a meeting → transcript → tasks → GitHub issues workflow. Runs with no backend at all. | React 19, TypeScript, Vite, Redux Toolkit, Tailwind, MDX, Vitest |
 | [**Granjur-Discord-Bot**](https://github.com/Aashir-Adnan/Granjur-Discord-Bot) | Operations bot for a software team's Discord: OTP verification, role-based access, ticket channels, meetings. Token-free demo included. | Node.js, discord.js, tests, CI |
+| [**Best-Girl-Overlay**](https://github.com/Aashir-Adnan/Best-Girl-Overlay) | Desktop overlay where my German Shepherd types and uses the mouse along with you, follows the cursor, and naps in her bed when you stop. Animated from real photos of her. Never records or sends what you type. Installers for Windows and Linux. | Rust, Tauri, TypeScript, Canvas, Vite, GitHub Actions |
 
 ## What I work with
 
