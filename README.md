@@ -12,7 +12,11 @@ Based in Canton, Michigan · US citizen · open to software, AI and application-
 
 <h2 align="center">Featured projects</h2>
 
-<p align="center"><img src="docs/readme/projects.svg" alt="Featured projects: IO, UBS Framework, UBS Portal, meeting-to-delivery, Kön, Best-Girl-Overlay" width="100%"></p>
+<table>
+<tr><td><a href="https://github.com/Aashir-Adnan/IO"><img src="docs/readme/card-0.svg" alt="IO" width="100%"></a></td><td><a href="https://github.com/Aashir-Adnan/UBS-Framework-Demo"><img src="docs/readme/card-1.svg" alt="UBS Framework" width="100%"></a></td></tr>
+<tr><td><a href="https://github.com/Aashir-Adnan/UBS-Portal-Demo"><img src="docs/readme/card-2.svg" alt="UBS Portal" width="100%"></a></td><td><a href="https://github.com/Aashir-Adnan/meeting-to-delivery"><img src="docs/readme/card-3.svg" alt="meeting-to-delivery" width="100%"></a></td></tr>
+<tr><td><a href="https://github.com/Aashir-Adnan/Kon"><img src="docs/readme/card-4.svg" alt="Kön" width="100%"></a></td><td><a href="https://github.com/Aashir-Adnan/Best-Girl-Overlay"><img src="docs/readme/card-5.svg" alt="Best-Girl-Overlay" width="100%"></a></td></tr>
+</table>
 
 <h2 align="center">Selected work</h2>
 
