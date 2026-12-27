@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476 150" width="476" height="150" role="img" aria-label="meeting-to-delivery"><style>text{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.card{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.p{transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}
+@keyframes ping{from{transform:scale(1);opacity:.9}to{transform:scale(3);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}</style><g class="card" style="animation-delay:0.36s"><g transform="translate(0,0)">
+<rect width="476" height="150" rx="14" fill="#0d0720" stroke="#e879f9" stroke-opacity=".35"/>
+<rect x="24" y="0" width="428" height="4" rx="2" fill="#e879f9"/>
+<circle cx="452" cy="22" r="5" fill="#e879f9"/><circle class="p" style="animation-delay:0.9s" cx="452" cy="22" r="5" fill="none" stroke="#e879f9" stroke-width="2"/>
+<text x="238.0" y="42" text-anchor="middle" font-size="20" font-weight="700" fill="#e879f9">meeting-to-delivery</text><text x="238.0" y="78" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Discord bot records a meeting, transcribes it, drafts</text><text x="238.0" y="98" text-anchor="middle" font-size="13.5" fill="#cbd5e1">tasks, then syncs approved ones to GitHub issues.</text>
+<text x="238.0" y="132" text-anchor="middle" font-size="12.5" fill="#94a3b8" letter-spacing=".3">Node.js · discord.js · MariaDB</text></g></g></svg>
